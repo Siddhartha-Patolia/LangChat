@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Virtual environment
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local chat database (contains your conversations)
+chatbot.db
+chatbot.db-*
+
+# macOS
+.DS_Store

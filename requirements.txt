@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+langchain-google-genai
+python-dotenv
+langgraph
+langgraph-checkpoint-sqlite
+streamlit
